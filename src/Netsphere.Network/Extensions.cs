@@ -1,6 +1,7 @@
 ﻿using System;
 using System.IO;
 using System.Numerics;
+using System.Runtime.InteropServices;
 using BlubLib.Threading.Tasks;
 using SharpLzo;
 
@@ -13,6 +14,10 @@ namespace Netsphere.Network
 
         public static byte[] CompressLZO(this byte[] data)
         {
+            // SharpLzo has no native library for macOS
+            if (RuntimeInformation.IsOSPlatform(OSPlatform.OSX))
+                return Lzo1X.Compress(data);
+
             using (s_sync.Lock())
                 return s_lzo.Compress(data);
         }
