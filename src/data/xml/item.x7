@@ -638,7 +638,7 @@
 		<sequence/>
 	</item>
 	<item item_key= "1021248"> 
-		<base name= "Electric Body" name_key="NELEBOD" attrib_comment_key="TIPELEBOD" sex="male"/>
+		<base name= "Electric Body" name_key="NELEBOD" attrib_comment_key="TIPELEBOD" sex="man"/>
 		<graphic icon_image="127_male_body.dds" to_part_scene_file="127_male_body.scn"/>
 		<esperchip/>
 		<etc/>
@@ -646,7 +646,7 @@
 	</item>
 	
 	<item item_key= "1031248"> 
-		<base name= "Electric Pants" name_key="NELELEG" attrib_comment_key="TIPELELEG" sex="male"/>
+		<base name= "Electric Pants" name_key="NELELEG" attrib_comment_key="TIPELELEG" sex="man"/>
 		<graphic icon_image="127_male_leg.dds" to_part_scene_file="127_male_leg.scn"/>
 		<esperchip/>
 		<etc/>
@@ -654,7 +654,7 @@
 	</item>	
 	
 	<item item_key= "1041248"> 
-		<base name= "Electric Hand" name_key="NELEHAND" attrib_comment_key="TIPELEHAND" sex="male"/>
+		<base name= "Electric Hand" name_key="NELEHAND" attrib_comment_key="TIPELEHAND" sex="man"/>
 		<graphic icon_image="127_male_hand.dds" to_part_scene_file="127_male_hand.scn"/>
 		<esperchip/>
 		<etc/>
@@ -3447,7 +3447,7 @@
 		<etc/>
 		<sequence/>
 	</item>
-	<item item_key="c">
+	<item item_key="1021008">
 		<base name="테이머 코르셋" name_key="N1021008" attrib_comment_key="T1021008" sex="woman"/>
 		<graphic icon_image="40_female_body.dds" to_node_scene_file1="40_female_skirt.scn" to_node_parent_node1="Bip01 Spine1" to_node_animation_part1="0" to_part_scene_file="40_female_body.scn"/>
 		<esperchip/>
@@ -41405,13 +41405,6 @@
 	<item item_key="3020010">
 		<base name="mechanical_wings" name_key="mechanical_wings" attrib_comment_key="TMECHANICAL_WINGS" feature_comment_key="TMECHANICAL_WINGS" sex="unisex"/>
 		<graphic icon_image="flying_special1.dds" to_node_scene_file1="Resources/Model/Weapon/wing_nouv.scn" to_node_parent_node1="Bip01 Spine2" to_node_animation_part1="2"/>
-		<esperchip/>
-		<etc/>
-		<sequence/>
-	</item>
-	<item item_key="">
-		<base name="Berserk" name_key="N3120001" attrib_comment_key="T3120001" sex="unisex"/>
-		<graphic icon_image="berserk.dds" />
 		<esperchip/>
 		<etc/>
 		<sequence/>

@@ -43,7 +43,7 @@ namespace ProudNet
             {
                 Channel = new Bootstrap()
                     .Group(_eventLoopGroup ?? eventLoopGroup)
-                    .Channel<SocketDatagramChannel>()
+                    .ChannelFactory(() => new SocketDatagramChannel(endPoint.AddressFamily))
                     .Handler(new ActionChannelInitializer<IChannel>(ch =>
                     {
                         var udpHandler = _serviceProvider.GetService<UdpHandler>();
