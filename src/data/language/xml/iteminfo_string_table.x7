@@ -11120,7 +11120,7 @@
 	<string key="TournamentRevolver" eng="Tournament Revolver"/>
 	<string key="TTOURNAMENTREVOLVER" eng="I don't know how you got this but take it?"/>
 	<string key="OSneedsNOskill" eng="Only Sword Skill"/>
-	<string key="TOSNEEDSNOSKILL"eng="This skill never got released. CC didn't want this. Baka!"/>
+	<string key="TOSNEEDSNOSKILL" eng="This skill never got released. CC didn't want this. Baka!"/>
 	<string key="M4_icey" eng="M4 Assault Rifle"/>
 	<string key="TM4_icey" eng="Some Assault Rifle with strange colors!"/>
 	<string key="BioDaggerSilver" eng="Bionic Spy Dagger"/>
@@ -11168,7 +11168,7 @@
 	<string key="CTlegM" eng="Creative Team Pants"/>
 	<string key="CThandM" eng="Creative Team Gloves"/>
 	<string key="CTfootM" eng="Creative Team Shoes"/>
-	<string key="IceyRevolver1" eng="Dusk & Dawn Revolver"/>
+	<string key="IceyRevolver1" eng="Dusk &amp; Dawn Revolver"/>
 	<string key="TICEYREVOLVER1" eng="Dusk will eat you and Dawn will make you shine!"/>
 	<string key="mechanical_wings" eng="Mechanical Wings"/>
 	<string key="TMECHANICAL_WINGS" eng="Wings made of Carbon Fiber!"/>
